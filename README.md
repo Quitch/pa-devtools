@@ -6,12 +6,11 @@ extracted from a Chromium snapshot's `resources.pak`.
 Pure Node, no dependencies, no shelling out to platform tools — the same
 commands work on Windows, Linux and macOS.
 
-**This tool is for PA's Coherent UI backend only.** Since build 124720
-(2026-11-15) PA renders its UI with CEF (Chromium 150) by default, and a
-current Chrome or Edge debugs that with no extra tooling — see
-[Debugging the CEF backend](#debugging-the-cef-backend). Coherent stays
-selectable with `--ui-backend=coherent` until it is dropped, and this tool
-is retired with it.
+**Retired.** This tool debugs PA's Coherent UI backend only, and PA has
+dropped Coherent. PA renders its UI with CEF (Chromium 150), which a current
+Chrome or Edge debugs with no extra tooling — see
+[Debugging the CEF backend](#debugging-the-cef-backend). The rest of this
+page is kept as a record.
 
 ## Debugging the CEF backend
 
